@@ -1,0 +1,102 @@
+I want to build a diagramming application similar to **Draw.io**, using **React** and **React Flow**.
+Please generate the full project structure, components, and example code.
+
+### **Requirements**
+
+### **Tech Stack**
+
+* React (preferably Vite or CRA)
+* React Flow
+* Zustand or Context API for state management
+* TailwindCSS or plain CSS for styling (choose whichever fits best)
+* Optional: localStorage or IndexedDB autosave
+
+---
+
+### **Core Features**
+
+1. **Canvas & Nodes (React Flow)**
+
+   * Add nodes by clicking a sidebar menu.
+   * Node types:
+
+     * Rectangle / Box
+     * Circle / Ellipse
+     * Diamond (decision)
+     * Text node
+   * Editable labels on nodes.
+   * Resizable nodes (React Flow resize controls).
+   * Custom node components.
+
+2. **Edges**
+
+   * Connect nodes with draggable edges.
+   * Right-click to delete edge.
+   * Style options for edges (straight, smoothstep).
+
+3. **Sidebar / Toolbar**
+
+   * Add node buttons
+   * Undo / Redo buttons
+   * Save / Load diagram
+   * Zoom In / Zoom Out / Fit View
+   * Delete selected node/edge
+
+4. **Node Editing**
+
+   * Inline text editing
+   * Color picker (background, border)
+   * Change node shape
+   * Drag & drop repositioning
+
+5. **Diagram Saving**
+
+   * Export diagram JSON
+   * Import diagram JSON
+   * Auto-save to localStorage every few seconds
+
+6. **Context Menu**
+
+   * Right-click node → delete, duplicate, change color, edit label
+   * Right-click canvas → create node
+
+7. **Project Structure**
+
+   * Include a structured folder layout like:
+
+     ```
+     src/
+       components/
+         Canvas/
+         Sidebar/
+         Toolbar/
+         CustomNodes/
+       state/
+       utils/
+       styles/
+     ```
+
+---
+
+### **Deliverables to Generate**
+
+1. **Complete React project structure**
+2. **Package.json with dependencies**
+3. **Main React Flow canvas component**
+4. **Sidebar with node creation buttons**
+5. **Custom node components (rectangle, circle, diamond, text)**
+6. **Zustand/Context state store**
+7. **Undo/Redo implementation**
+8. **Save/Load diagram logic**
+9. **Example styles**
+10. **App.tsx wiring everything together**
+11. **Instructions to run the project**
+
+---
+
+### **Output Format**
+
+* Provide actual full source code.
+* Do not summarize; generate real working code.
+* Add comments explaining important parts.
+* Ensure React Flow imports and usage are correct.
